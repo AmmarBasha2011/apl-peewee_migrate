@@ -1,0 +1,20 @@
+{
+  "name": "peewee_migrate",
+  "package": "peewee-migrate",
+  "version": "1.0.0",
+  "title": "مكتبة peewee_migrate — مكتبة peewee_migrate للغة APL للغة APL",
+  "description": "مكتبة peewee_migrate للغة APL. كلمات عربية للغة APL تلف حزمة peewee_migrate.",
+  "entry": "peewee_migrate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "peewee-migrate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "peewee_migrate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-peewee_migrate"
+}
